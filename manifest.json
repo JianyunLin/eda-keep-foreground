@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "EDA 前台保持 + 播放修复",
+  "version": "1.0.0",
+  "description": "让华渔优课课程页面始终认为自己在可见、聚焦状态；并修补 CDN 分片 504 造成的播放卡死。",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["*://*.eda.ndhy.com/*"],
+      "js": ["inpage.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}
